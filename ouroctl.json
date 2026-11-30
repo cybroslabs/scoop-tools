@@ -1,19 +1,19 @@
 {
-    "version": "ouroctl-v2.18.37",
+    "version": "ouroctl-v2.18.38",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/ouroctl-v2.18.37/ouroctl_Windows_x86_64.zip",
+            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/ouroctl-v2.18.38/ouroctl_Windows_x86_64.zip",
             "bin": [
                 "ouroctl.exe"
             ],
-            "hash": "d04a40b8b5b06858ee2df6ba6beee838c0230254178548cea67f4b29c1ba43b9"
+            "hash": "b7f9c8d90012a0de9f0620113fa433db54f347622814e5f18d8fe8327ae9d77e"
         },
         "arm64": {
-            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/ouroctl-v2.18.37/ouroctl_Windows_arm64.zip",
+            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/ouroctl-v2.18.38/ouroctl_Windows_arm64.zip",
             "bin": [
                 "ouroctl.exe"
             ],
-            "hash": "65e150f73581d62b78660b244dcf405e8dc957e95d249f7027b000967a4300ee"
+            "hash": "be851a94ebefa2ce4f779e9344468e4eeccd3ad611048a14cc164386c7aeb85e"
         }
     },
     "homepage": "https://www.cybroslabs.com/en/products/openhes",
