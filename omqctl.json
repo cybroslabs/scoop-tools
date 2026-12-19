@@ -1,19 +1,19 @@
 {
-    "version": "omqctl-v0.8.16",
+    "version": "omqctl-v0.8.17",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/omqctl-v0.8.16/omqctl_Windows_x86_64.zip",
+            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/omqctl-v0.8.17/omqctl_Windows_x86_64.zip",
             "bin": [
                 "omqctl.exe"
             ],
-            "hash": "2a75047db6884469ea2401a832f9e35e6f904e52028bd7de4a71239ee7ff4479"
+            "hash": "28b1d89e6f53771d30a373c79e5e54f8651883cdd4205d0de050d5da272fc802"
         },
         "arm64": {
-            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/omqctl-v0.8.16/omqctl_Windows_arm64.zip",
+            "url": "https://github.com/cybroslabs/homebrew-tools/releases/download/omqctl-v0.8.17/omqctl_Windows_arm64.zip",
             "bin": [
                 "omqctl.exe"
             ],
-            "hash": "5c3eab1f8ad0e10a87b0ff8d7da74a032c8d87e0f694039faa9e9ba1046c3a4d"
+            "hash": "416e07ac1b738858be0dc68c23b3559b406962998ca5b592b6eea8100e58f9d0"
         }
     },
     "homepage": "https://www.cybroslabs.com/en/products/octopusmq",
